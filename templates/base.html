@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#030306">
   <title>{% block title %}QUBO — AI. CREATE. CONNECT.{% endblock %}</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=mobile1">
 </head>
 <body>
   <div class="ambient ambient-top"></div>
@@ -25,7 +25,7 @@
         <a href="{{ url_for('about') }}">О QUBO</a>
       </nav>
       <a class="btn btn-gradient nav-cta" href="{{ url_for('community') }}">Войти в сообщество <span>↗</span></a>
-      <button class="mobile-toggle" type="button" aria-label="Открыть меню" onclick="toggleMenu()">☰</button>
+      <button class="mobile-toggle" type="button" aria-label="Открыть меню" aria-controls="navLinks" aria-expanded="false" onclick="toggleMenu()">☰</button>
     </div>
   </header>
   <main>{% block content %}{% endblock %}</main>
@@ -57,6 +57,6 @@
     </div>
     <div class="container copyright">© 2026 QUBO. AI. CREATE. CONNECT.</div>
   </footer>
-  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}?v=mobile1"></script>
 </body>
 </html>
