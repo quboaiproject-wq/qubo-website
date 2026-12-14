@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block title %}QUBO — AI. CREATE. CONNECT.{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="container hero-inner fade-in">
+    <div class="hero-brand-lockup">
+      <img src="{{ url_for('static', filename='img/qubo-logo.png') }}" alt="Логотип QUBO">
+      <span>QUBO</span>
+    </div>
+    <div class="hero-kicker"><span class="kicker-line"></span> AI. CREATE. CONNECT.</div>
+    <h1>Создавай новое.<br><span class="gradient-text">Открывай больше.</span></h1>
+    <p class="hero-copy">QUBO — пространство, где искусственный интеллект, технологии и творчество превращаются в реальные возможности.</p>
+    <div class="hero-actions">
+      <a class="btn btn-gradient" href="{{ url_for('education') }}">Исследовать QUBO <span>↗</span></a>
+      <a class="btn btn-ghost" href="{{ url_for('community') }}">Присоединиться к сообществу</a>
+    </div>
+    <div class="hero-bottom-note">LEARN <i>•</i> CREATE <i>•</i> CONNECT <i>•</i> EXPLORE</div>
+  </div>
+  <div class="hero-orbit orbit-one"></div>
+  <div class="hero-orbit orbit-two"></div>
+</section>
+<section class="section intro-section">
+  <div class="container">
+    <div class="section-heading fade-in">
+      <span class="section-label">WELCOME TO QUBO</span>
+      <h2>Технологии — это инструмент.<br><span class="gradient-text">Возможности создаёшь ты.</span></h2>
+      <p>Мы объединяем людей, которые хотят разбираться в новых технологиях, экспериментировать и воплощать собственные идеи.</p>
+    </div>
+    <div class="feature-grid">
+      <article class="feature-card fade-in"><span class="feature-index">01</span><div class="feature-symbol">✳</div><h3>Изучай</h3><p>Осваивай нейросети, цифровые инструменты и технологии будущего.</p></article>
+      <article class="feature-card fade-in"><span class="feature-index">02</span><div class="feature-symbol">⌘</div><h3>Создавай</h3><p>Превращай идеи в сайты, визуальные проекты и цифровые продукты.</p></article>
+      <article class="feature-card fade-in"><span class="feature-index">03</span><div class="feature-symbol">↗</div><h3>Общайся</h3><p>Находи единомышленников, делись опытом и развивайся вместе.</p></article>
+    </div>
+  </div>
+</section>
+<section class="closing-section fade-in">
+  <div class="container closing-inner">
+    <span class="section-label">THE QUBO MINDSET</span>
+    <h2>Будущее не нужно ждать.<br><span class="gradient-text">Его можно создавать.</span></h2>
+    <a class="btn btn-gradient" href="{{ url_for('community') }}">Войти в сообщество <span>↗</span></a>
+  </div>
+</section>
+{% endblock %}
