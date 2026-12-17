@@ -2,10 +2,14 @@
 <html lang="ru">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#030306">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap">
   <title>{% block title %}QUBO — AI. CREATE. CONNECT.{% endblock %}</title>
-  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=services1">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}?v=mobile1">
 </head>
 <body>
   <div class="ambient ambient-top"></div>
@@ -14,7 +18,7 @@
   <header id="navbar">
     <div class="container nav-container">
       <a class="brand" href="{{ url_for('index') }}">
-        <img src="{{ url_for('static', filename='img/qubo-logo.png') }}" alt="QUBO">
+        <img src="{{ url_for('static', filename='img/qubo-logo-256.png') }}" alt="QUBO">
         <span>QUBO</span>
       </a>
       <nav class="nav-links" id="navLinks">
@@ -24,6 +28,7 @@
         <a href="{{ url_for('community') }}">Сообщество</a>
         <a href="{{ url_for('events') }}">Мероприятия</a>
         <a href="{{ url_for('about') }}">О QUBO</a>
+        <a class="nav-mobile-cta" href="{{ url_for('community') }}">Войти в сообщество ↗</a>
       </nav>
       <a class="btn btn-gradient nav-cta" href="{{ url_for('community') }}">Войти в сообщество <span>↗</span></a>
       <button class="mobile-toggle" type="button" aria-label="Открыть меню" aria-controls="navLinks" aria-expanded="false" onclick="toggleMenu()">☰</button>
@@ -34,7 +39,7 @@
     <div class="container footer-grid">
       <div>
         <a class="brand footer-brand" href="{{ url_for('index') }}">
-          <img src="{{ url_for('static', filename='img/qubo-logo.png') }}" alt="QUBO"><span>QUBO</span>
+          <img src="{{ url_for('static', filename='img/qubo-logo-256.png') }}" alt="QUBO"><span>QUBO</span>
         </a>
         <p class="footer-desc">Пространство на пересечении искусственного интеллекта, технологий, творчества и новых идей.</p>
       </div>
@@ -59,6 +64,6 @@
     </div>
     <div class="container copyright">© 2026 QUBO. AI. CREATE. CONNECT.</div>
   </footer>
-  <script src="{{ url_for('static', filename='js/main.js') }}?v=services1"></script>
+  <script src="{{ url_for('static', filename='js/main.js') }}?v=mobile1"></script>
 </body>
 </html>
