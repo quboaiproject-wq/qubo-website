@@ -19,6 +19,10 @@ def education():
 def projects():
     return render_template("projects.html")
 
+@app.route("/services")
+def services():
+    return render_template("services.html")
+
 @app.route("/community")
 def community():
     return render_template("community.html")
